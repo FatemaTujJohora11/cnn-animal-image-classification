@@ -1,0 +1,6 @@
+class,precision,recall,f1_score,support
+cats,0.6526,0.6200,0.6359,200
+dogs,0.5969,0.5850,0.5909,200
+snakes,0.7991,0.8550,0.8261,200
+macro_avg,0.6829,0.6867,0.6843,600
+weighted_avg,0.6829,0.6867,0.6843,600
