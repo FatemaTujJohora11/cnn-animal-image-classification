@@ -14,6 +14,12 @@ I trained and evaluated **117 distinct configurations** in Python using TensorFl
 
 This repository documents **results from my original Lab 4 & 5 experiments**. It does not claim new experiments or independent replication of the reported scores.
 
+## Final Report
+
+[**Read the Complete Lab 4 & 5 Report (PDF)**](CNN_Animal_Classification_Labs_4_5_Public.pdf)
+
+This public report has student-identifying information removed. The experiment results are from the original coursework; the accompanying video is not included in this repository.
+
 ## Dataset and Experimental Setup
 
 | Item | Original experiment |
