@@ -119,7 +119,10 @@ The project was completed using the course-provided dataset and a course-provide
 ## Files and Reproducibility
 
 - [Selected experiment summary](results/selected_experiments.csv) — key metrics transcribed from the final report
-- [Result interpretation](results/README.md) — model-selection and test-reuse considerations
+- [Final model metrics](results/final_model_metrics.csv) — accuracy, loss, macro scores, and model parameters for EXP_074 and EXP_044
+- [EXP_074 confusion matrix](results/confusion_matrix_EXP_074.csv) and [classification report](results/classification_report_EXP_074.csv)
+- [EXP_044 confusion matrix](results/confusion_matrix_EXP_044.csv) and [classification report](results/classification_report_EXP_044.csv)
+- [Result interpretation and provenance](results/README.md) — model-selection and test-reuse considerations
 
 The original final report documents 117 runs, saved checkpoints, graphs, and classification analyses. Additional source code and privacy-reviewed original result exports may be added later. The selected summary CSV is **report-derived**, not a newly generated training output.
 
