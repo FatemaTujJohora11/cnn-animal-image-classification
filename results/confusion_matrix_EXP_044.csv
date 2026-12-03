@@ -1,0 +1,4 @@
+actual_class,predicted_cats,predicted_dogs,predicted_snakes,total
+cats,146,38,16,200
+dogs,71,114,15,200
+snakes,6,23,171,200
