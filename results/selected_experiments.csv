@@ -1,0 +1,8 @@
+experiment_id,best_validation_accuracy_pct,observed_test_accuracy_pct,training_time_seconds,model_selection_note
+EXP_001,54.00,53.17,353.78,Baseline
+EXP_002,62.67,61.00,324.02,Early improvement
+EXP_014,74.83,71.83,161.65,Tied highest observed test accuracy
+EXP_044,74.83,71.83,150.52,Representative highest observed test model
+EXP_074,77.33,68.67,209.10,Validation-selected model
+EXP_079,77.33,70.17,266.18,Tied highest validation accuracy
+EXP_088,77.33,68.67,217.78,Tied highest validation accuracy
